@@ -1,7 +1,7 @@
 Welcome to the MarkdownToPdf wiki!
 
-For usage, see: https://github.com/tkubec/MarkdownToPdf/wiki/MarkdownToPdf-Library
+For usage, see: https://github.com/geertjanthomas/MarkdownToPdf/wiki/MarkdownToPdf-Library
 
-For code examples, see: https://github.com/tkubec/MarkdownToPdf/tree/master/Tests/Examples
+For code examples, see: https://github.com/geertjanthomas/MarkdownToPdf/tree/main/Tests/Examples
 
-For output PDF examples, see: https://github.com/tkubec/MarkdownToPdf/tree/master/Tests/output
+For output PDF examples, see: https://github.com/geertjanthomas/MarkdownToPdf/tree/main/Tests/output
